@@ -1,11 +1,10 @@
-import { Authguard } from "@/modules/auth/ui/component/auth-guard";
-import { OrganizationGuard } from "@/modules/auth/ui/component/organization-guard";
+import TheDashbaordLayout from "@/modules/dashboard/ui/layout/dashboard-layout";
 
-const DashbaordLayout = ({ children }: { children: React.ReactNode }) => {
+const  DashbaordLayout = ({ children }: { children: React.ReactNode }) => {
   return (
-    <Authguard>
-      <OrganizationGuard>{children}</OrganizationGuard>
-    </Authguard>
+    <TheDashbaordLayout>
+      {children}
+    </TheDashbaordLayout>
   );
 };
 
