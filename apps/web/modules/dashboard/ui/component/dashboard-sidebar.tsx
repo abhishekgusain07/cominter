@@ -113,6 +113,9 @@ export const DashbaordSidebar = () => {
                                         asChild
                                         isActive  = {isActive(item.url)}
                                         tooltip={(item.title)}
+                                        className={cn(
+                                            isActive(item.url) && "bg-gradient-to-br from-sidebar-primary to-[#0066ff]! text-sidebar-primary-foreground! hover:to-[#0066ff]/90!"
+                                        )}
                                     >
                                         <Link href={item.url}>
                                         <item.icon className="size-4" />
@@ -137,6 +140,9 @@ export const DashbaordSidebar = () => {
                                     className="list-none"
                                 >
                                     <SidebarMenuButton
+                                        className={cn(
+                                            isActive(item.url) && "bg-gradient-to-br from-sidebar-primary to-[#0066ff]! text-sidebar-primary-foreground! hover:to-[#0066ff]/90!"
+                                        )}
                                         asChild
                                         isActive  = {isActive(item.url)}
                                         tooltip={(item.title)}
@@ -165,6 +171,9 @@ export const DashbaordSidebar = () => {
                                     className="list-none"
                                 >
                                     <SidebarMenuButton
+                                    className={cn(
+                                        isActive(item.url) && "bg-gradient-to-br from-sidebar-primary to-[#0066ff]! text-sidebar-primary-foreground! hover:to-[#0066ff]/90!"
+                                    )}
                                         asChild
                                         isActive  = {isActive(item.url)}
                                         tooltip={(item.title)}
