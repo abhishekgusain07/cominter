@@ -5,6 +5,7 @@ export const WIDGET_SCREENS = [
     "voice",
     "auth",
     "chat",
+    "inbox",
     "contact"
 ] as const;
 
